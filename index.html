@@ -1,11 +1,190 @@
+
 <!DOCTYPE html>
-<html lang="pt/br">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>DRYP Beauty - Home</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+
+<header>
+    <div class="logo">DRYP</div>
+
+    <div class="menu-toggle">☰</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="maquiagem.html">Maquiagem</a>
+        <a href="produtos.html">Produtos</a>
+        <a href="cabelo.html">Cabelo</a>
+        <a href="skincare.html">Skincare</a>
+        <a href="looks.html">Looks</a>
+        <a href="acessorios.html">Acessórios</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Home</h1>
+        <p>
+            No DRYP você pode explorar um pouco de tudo. Aqui a prioridade é você, 
+            sinta o seu poder!
+        </p>
+
+        <a href="#conteudo" class="btn">Explorar</a>
+    </div>
+</section>
+
+<section class="section" id="conteudo">
+    <h2 class="section-title">Home</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <iframe 
+src="https://v1.pinimg.com/videos/mc/720p/e8/40/69/e84069085f4cf65f3c19fc5cb696f4be.mp4"
+width="400"
+height="600"
+frameborder="0">
+</iframe>
+            <div class="card-content">
+                <h3>Aprenda a se maquiar.</h3>
+            </div>
+        </div>
+
+        <div class="card">
+    <iframe 
+src="https://v1.pinimg.com/videos/mc/720p/ee/3a/94/ee3a94737173af85999bf2fc95569644.mp4"
+width="400"
+height="600"
+frameborder="0">
+</iframe>
+            <div class="card-content">
+                <h3>Escolha seu look</h3>
+            </div>
+        </div>
+
+        <div class="card">
+        <iframe 
+src="https://v1.pinimg.com/videos/mc/720p/95/d9/05/95d9058e47c428e7aa6a0d208f9d2887.mp4""
+width="400"
+height="600"
+frameborder="0">
+</iframe>
+            <div class="card-content">
+                <h3>cuide do seu rosto</h3>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <div class="about">
+
+        <img src="https://i.pinimg.com/736x/ee/c4/a0/eec4a0faaa38f5d88cca328a9ca1c755.jpg">
+
+        <div>
+            <h2 class="section-title">Sobre o DRYP</h2>
+
+            <p>
+                A Dryp nasceu da união de cinco amigas apaixonadas por beleza e autocuidado.
+                Com dedicação e criatividade, elas transformaram o site em uma referência para
+                 milhares de mulheres, ajudando a fortalecer a autoestima, a confiança e o bem-estar.
+                Hoje, a Dryp é uma comunidade que inspira mulheres a valorizarem sua própria
+                 beleza todos os dias.
+
+            </p>
+
+            <br>
+        </div>
+
+    </div>
+</section>
+
+<script src="script.js"></script>
 </body>
 </html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro</title>
+</head>
+<body>
+
+    <h1>Cadastro de Usuário</h1>
+
+    <input type="text" id="nome" placeholder="Nome"><br><br>
+
+    <input type="email" id="email" placeholder="E-mail"><br><br>
+
+    <input type="password" id="senha" placeholder="Senha"><br><br>
+
+    <button onclick="cadastrar()">Cadastrar</button>
+ <button onclick="mostrar()">Mostrar Dados</button>
+    <script>
+        function cadastrar() {
+
+            let nome = document.getElementById("nome").value;
+            let email = document.getElementById("email").value;
+            let senha = document.getElementById("senha").value;
+
+            let usuario = {
+                nome: nome,
+                email: email,
+                senha: senha
+            };
+
+            localStorage.setItem("usuario", JSON.stringify(usuario));
+
+            alert("Cadastro realizado com sucesso!");
+            
+        }
+    </script>
+<footer>
+    <div class="footer-grid">
+
+        <div>
+            <h4>DRYP</h4>
+            <p>
+                Plataforma de beleza inspirada em tendências luxuosas.
+            </p>
+        </div>
+
+        <div>
+            <h4>Navegação</h4>
+            <a href="#">Home</a><br>
+            <a href="#">Blog</a><br>
+            <a href="#">Contato</a>
+        </div>
+
+        <div>
+            <h4>Redes</h4>
+            <p>Instagram</p>
+            <p>TikTok</p>
+            <p>Pinterest</p>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
